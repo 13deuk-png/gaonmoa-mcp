@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.13deuk-png/gaonmoa-calculation-tools",
+  "title": "가온모아 계산 도구",
+  "description": "한국 생활·실무 계산(평수 환산, 영업일, 근무시간, 복리) — 참고용, 기준일·출처 포함",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gaonmoa.com/api/mcp"
+    }
+  ]
+}
